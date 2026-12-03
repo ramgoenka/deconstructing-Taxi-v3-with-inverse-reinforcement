@@ -1,0 +1,7 @@
+{
+  "lambda": 0.01,
+  "lr": 0.5,
+  "n_iter": 5000,
+  "tol": 1e-06,
+  "rule": "smallest lambda with all 15 runs converged at lr=0.5"
+}
